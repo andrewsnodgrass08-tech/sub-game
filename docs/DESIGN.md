@@ -33,13 +33,25 @@ Target dive length: 3 to 5 minutes. **(proposed)**
 - Diving is always free, so a player can never be too broke to continue. **(proposed)**
 
 ### Sub
-- First-person cockpit view, to keep the wreck dark and close. **(proposed)**
-- Moves in all directions and turns, with slight drift. It stays level: no rolling. **(proposed)**
+- First-person cockpit view.
+- Controls are listed below. The sub drifts slightly when you let go. **(drift proposed)**
 - Weighty but responsive. Tight spaces should be the challenge, not the controls.
 - The headlight is always available and costs nothing to use. **(proposed)**
 
+### Controls
+
+| Input | Action |
+|---|---|
+| Up / Down arrows | Tilt the nose up / down |
+| Left / Right arrows | Turn left / right, leaning slightly into the turn **(lean proposed)** |
+| Left click (hold) | Move forward, the way the nose points |
+| Right click (hold) | Move backward |
+| Space (hold) | Rise straight up, whatever the tilt |
+| Ctrl (hold) | Sink straight down, whatever the tilt |
+| E (hold) | Grab the salvage in the centre of the view **(proposed)** |
+
 ### Salvage
-- Aim at an item in range and hold a button to grab it. Bigger items take longer. **(proposed)**
+- Point the sub at an item in range and hold the grab key. Bigger items take longer. **(proposed)**
 - Items can be dropped to make room for better ones.
 - The best items sit deepest in the wreck, furthest from the exit.
 
@@ -73,6 +85,8 @@ The first upgrade should take about two successful dives.
 
 ## Look and sound
 
+- Reference: the user's screenshot of a submarine combat game. Take from it the deep teal water, murky distance, drifting particles, rocky seabed, weathered metal hulls and thin, clean instrument-style HUD.
+- Don't take its third-person camera (this game is first person). Its weapons, teams and touch controls are assumed not to apply. **(proposed)**
 - Darkness is the main visual tool. The headlight, a few emergency lights and glints off salvage guide the player.
 - Dark must still be readable: getting lost is fine, being unable to see the wall in front of you is not.
 - Sound carries the tension: hull creaks, muffled engine, and breathing that quickens as oxygen drops.
@@ -89,8 +103,7 @@ The first upgrade should take about two successful dives.
 
 ## Open questions
 
-1. First-person cockpit or third-person camera? This affects wreck scale and the art budget, so decide it before Milestone 1.
-2. Is losing all cargo on failure right, or should the player keep some?
-3. Are there really no threats beyond oxygen and collisions?
-4. PC only, or consoles too? The draft assumes PC with gamepad support.
-5. Is there an ending, or do players simply keep diving?
+1. Is losing all cargo on failure right, or should the player keep some?
+2. Are there really no threats beyond oxygen and collisions?
+3. PC only, or consoles too? The draft assumes PC with gamepad support.
+4. Is there an ending, or do players simply keep diving?
